@@ -1,1 +1,1 @@
-[<color=cyan>DEV</color>] Update log here, The menu is now called X509, this is a new section where you are reading this message from. Remember, if you get banned for abusing any mods, i am not resposible.
+[<color=cyan>DEV</color>] Menu got revamped again, left side panel added
