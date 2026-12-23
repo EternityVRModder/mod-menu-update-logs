@@ -1,1 +1,1 @@
-[<color=cyan>DEV</color>] Menu got revamped again, left side panel added
+[<color=cyan>DEV</color>] Menu design has been fully revamped now.
