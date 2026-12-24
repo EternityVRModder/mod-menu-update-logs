@@ -1,1 +1,1 @@
-[<color=cyan>DEV</color>] Menu design has been fully revamped now.
+[<color=cyan>DEV</color>] Lag mods got patched, so they are removed until a new method is found out.
